@@ -1,0 +1,4 @@
+upstream: https://github.com/pac4j/spring-security-pac4j
+commit: d045b7c7d756a1339145d667bb01f8a209b55db9
+license: Apache-2.0
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
